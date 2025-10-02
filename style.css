@@ -1,0 +1,309 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(240, 248, 255, 0.951);
+}
+
+#main{
+    height: 210px;
+    background-color: #162B45;
+    text-align: center;
+}
+
+.main1{
+    color: white;
+    padding-top: 60px;
+    font-size: 60px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.main2{
+    color: white;
+    padding-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-weight: 100;
+    font-size: 20px;
+}
+
+#about{
+    height: 300px;
+    background-color: white;
+    margin-top: 50px;
+    margin-right: 300px;
+    margin-left: 300px;
+    border-radius: 30px;
+}
+
+.about1{    
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 70px;
+    font-weight: 600;
+}
+
+.about2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#education{
+    height: 400px;
+    background-color: #D9ECFF;
+    margin-top: 50px;
+    margin-right: 300px;
+    margin-left: 300px;
+    border-radius: 30px;
+}
+
+.education1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 70px;
+    font-weight: 700;
+}
+
+#education2{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top:10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#education3{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#skills{
+    height: 500px;
+    background-color: #D9ECFF;
+    margin-top: 50px;
+    margin-right: 300px;
+    margin-left: 300px;
+    border-radius: 30px;
+}
+
+.skills1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 70px;
+    font-weight: 700;
+}
+
+#skills2{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#skills3{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#skills4{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#skills5{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#projects{
+    height: 500px;
+    background-color: #D9ECFF;
+    margin-top: 50px;
+    margin-right: 300px;
+    margin-left: 300px;
+    border-radius: 30px;
+}
+
+.projects1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 70px;
+    font-weight: 700;
+}
+
+#projects2{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#projects3{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#projects4{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#contacts{
+    height: 450px;
+    background-color: #D9ECFF;
+    margin-top: 50px;
+    margin-right: 300px;
+    margin-left: 300px;
+    border-radius: 30px;
+}
+
+.contacts1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 70px;
+    font-weight: 700;
+}
+
+#contacts2{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#contacts3{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#contacts4{
+    background-color: white;
+    height: 50px;
+    padding-top: 15px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+#footer{
+    height: 80px;
+    background-color: #162B45;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer1{
+    color: white;
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* font-style: italic; */
+    /* font-weight: 100; */
+    /* font-size: 20px; */
+}
